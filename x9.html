@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <script>/* alamat relay HP<->laptop; kosong = ntfy.sh */
-try{var u=(localStorage.getItem('edhyx_relay')||'').trim().replace(/\/+$/,'');if(/^(https:\/\/[a-z0-9.-]+|http:\/\/localhost:\d+)$/i.test(u))window.__xRelay=u+'/'}catch(e){}</script>
+try{var u=(localStorage.getItem('edhyx_relay')||'https://edhyx-relay.edhymaster70.workers.dev').trim().replace(/\/+$/,'');if(/^(https:\/\/[a-z0-9.-]+|http:\/\/localhost:\d+)$/i.test(u))window.__xRelay=u+'/'}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#020200">
@@ -6512,7 +6512,7 @@ function pasang(){
   var b=document.createElement('button');b.type='button';b.textContent='Tes & simpan';
   b.style.cssText='padding:8px 14px;border:1px solid #3a3d41;border-radius:10px;background:none;color:inherit;font:inherit';
   var n=document.createElement('small');n.style.cssText='display:block;margin-top:6px;opacity:.75';
-  n.textContent=(window.__xRelay?'Sekarang: relay sendiri.':'Sekarang: ntfy.sh (gratis, jatah harian).')+' Isi alamat yang sama di HP dan laptop. Kosongkan untuk kembali ke ntfy.sh.';
+  n.textContent=(window.__xRelay?'Sekarang: relay sendiri ('+window.__xRelay.replace(/\/$/,'')+').':'Sekarang: ntfy.sh (gratis, jatah harian).')+' Sudah terisi otomatis di HP dan laptop. Isi alamat lain hanya jika ingin mengganti.';
   b.onclick=async function(){
     var u=i.value.trim().replace(/\/+$/,'');
     try{
